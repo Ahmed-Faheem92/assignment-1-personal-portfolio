@@ -1,0 +1,189 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body {
+    background-color: beige;
+
+}
+
+header {
+    background-color: dodgerblue;
+    margin: 30px;
+    padding: 20px;
+    align-items: center;
+    border-radius: 15px;
+}
+header h2  {
+    color: aliceblue;
+    font-size: 40px;
+    text-align: center;
+    margin-bottom: 15px;
+
+}
+header h3 {
+    color: cadetblue;
+    font-size: 30px;
+    text-align: center;
+}
+.navi{
+    display: flex;
+    justify-content: center;
+}
+
+.navi a{
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    margin: 15px;
+    align-items: center;
+    background-color: aqua;
+    border-radius: 25px;
+    padding: 10px;
+
+}
+.navi a:hover{
+    background-color: darkcyan;
+}
+.main {
+    background-color: azure;
+    margin: 30px;
+    padding: 20px;
+    border-radius: 15px;
+    gap: 20px;
+
+}
+.main h2 {
+    color: dodgerblue;
+    font-weight: 30px;
+    margin-bottom: 15px;
+}
+.main img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin-top: 15px;
+}
+span {
+    color: dodgerblue;
+}
+
+.main a{
+    display: inline-block;
+
+    text-decoration: none;
+     background-color: aqua;
+    border-radius: 25px;
+    padding: 10px;
+    margin: 10px;
+
+}
+.main a:hover{
+    background-color: darkcyan;
+}
+.main2 {
+    background-color: azure;
+    margin: 30px;
+    padding: 20px;
+    border-radius: 15px;
+    gap: 20px;
+    
+}
+.main2 h2{
+    color: dodgerblue;
+    font-weight: 30px;
+    margin-bottom: 15px;
+}
+#text {
+    
+    margin-top: 15px;
+}
+.card {
+    background-color: antiquewhite;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 100px;
+    display: inline-block;
+    flex-direction: column;
+}
+.cards h3 {
+    color: dodgerblue;
+    margin-bottom: 15px;
+}
+.main3 {
+    background-color: azure;
+    margin: 30px;
+    padding: 20px;
+    border-radius: 15px;
+    gap: 20px;
+
+}
+.main3 h2 {
+    color: dodgerblue;
+    font-weight: 30px;
+    margin-bottom: 15px;
+}
+.cv {
+    background-color: cornsilk;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 100px;
+    max-width: 40%;
+    flex-direction: row;
+    display: block;
+    gap: 20px;
+    border-left: solid 4px #008caf;
+}
+.main3 h4 , h5 {
+    color: dodgerblue;
+    font-weight: 30px;
+    margin: 15px;
+}
+.cont {
+    background-color: dodgerblue;
+    margin: 30px;
+    padding: 25px;
+    border-radius: 15px;
+    gap: 20px;
+}
+.cont h2 {
+     color:white;
+    font-weight: 30px;
+    margin-bottom: 15px;
+}
+.cont p {
+    color: white;
+    font-weight: 30px;
+    margin-top: 15px;
+    margin-bottom: 20px;
+}
+.cont a{
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    margin: 15px;
+    align-items: center;
+    background-color: aqua;
+    border-radius: 25px;
+    padding: 10px;
+}
+.cont a:hover{
+    background-color: darkcyan;
+}
+.copyright {
+    background-color: darkblue;
+    margin: 30px;
+    padding: 25px;
+    border-radius: 15px;
+}
+.copyright p {
+    color: white;
+    font-weight: 100;
+    text-align: center;
+}
+
